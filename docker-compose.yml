@@ -7,7 +7,7 @@ services:
     environment:
       POSTGRES_DB: search_presentation
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: mkounga10
+      POSTGRES_PASSWORD: postgres
     volumes:
       - postgres_data:/var/lib/postgresql/data
     ports:
@@ -28,7 +28,7 @@ services:
     container_name: searchengine-backend
     restart: unless-stopped
     environment:
-      - DATABASE_URL=postgresql+psycopg://postgres:mkounga10@db:5432/search_presentation
+      - DATABASE_URL=postgresql+psycopg://postgres:postgres@db:5432/search_presentation
       - JWT_SECRET_KEY=your-super-secret-jwt-key-change-in-production
       - SECRET_KEY=flask-secret-key-change-in-production
       - FLASK_ENV=production

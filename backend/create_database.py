@@ -10,7 +10,7 @@ def create_database():
             host="localhost",
             port=5432,
             user="postgres",
-            password="mkounga10",
+            password="postgres",
             database="postgres"  # Connect to default database
         )
         conn.autocommit = True
@@ -29,7 +29,7 @@ def create_database():
             host="localhost",
             port=5432,
             user="postgres",
-            password="mkounga10",
+            password="postgres",
             database="search_presentation"
         )
         cursor = conn.cursor()
